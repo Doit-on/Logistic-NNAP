@@ -2,10 +2,10 @@
 NNAP Logistics & Field Service System
 บริษัท เหนือน้ำแอร์ปทุมธานี จำกัด (NNAP)
 =====================================================
-Version: v1.0.7
-Build Date: 2026-11-11 13:51:43
+Version: v1.1.1
+Build Date: 2026-12-30 08:31:22
 Target: GitHub Pages (doit-on.github.io/Logistic-NNAP)
-Features in NNAP Dedicated Edition v1.0.7:
+Features in NNAP Dedicated Edition v1.1.1:
 1. Dedicated NNAP Operating System (แยกโปรแกรมเด็ดขาด ไม่ปนกับ LMI):
    - ล็อคระบบสังกัด NNAP 100% ใช้งานง่าย ชัดเจน ไม่สับสน
    - ตัดปุ่มสลับบริษัทและตัวเลือกบริษัทออกทั้งหมด
